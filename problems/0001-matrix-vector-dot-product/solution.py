@@ -1,0 +1,10 @@
+def matrix_dot_vector(a: list[list[int|float]], b: list[int|float]) -> list[int|float]:
+    # Return a list where each element is the dot product of a row of 'a' with 'b'.
+    # If the number of columns in 'a' does not match the length of 'b', return -1.
+    if not a or not a[0]:
+        return -1
+    n_cols = len(a[0])
+    if n_cols != len(b):
+        return -1
+    return [sum(a_ij * b_j for a_ij, b_j in zip(row,b)) for row in a]
+    pass
