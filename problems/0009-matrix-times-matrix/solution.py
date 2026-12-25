@@ -23,5 +23,10 @@ def matrixmul(a:list[list[int|float]],
                 total += A * B
             new_row.append(total)
         result.append(new_row)
+    # return [
+    #     [sum(a * b for a, b in zip(row_A, col_B)) for col_B in B_T]
+    #     for row_A in A
+    # ].  ene iluu engiin bichiglel
 
+    
     return result
