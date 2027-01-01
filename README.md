@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**25** solved · 10 problems · 0 labs · 0 math · 15 intuition
+**26** solved · 10 problems · 0 labs · 0 math · 16 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -32,6 +32,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Average on the go](https://www.deep-ml.com/intuition/running-average) | easy | 2026-12-26 | [solution](intuition/running-average-average-on-the-go) |
 | [Average speed](https://www.deep-ml.com/intuition/average-speed) | easy | 2026-12-25 | [solution](intuition/average-speed-average-speed) |
 | [Both lights green](https://www.deep-ml.com/intuition/both-lights-green) | easy | 2026-12-25 | [solution](intuition/both-lights-green-both-lights-green) |
+| [Every user, every movie](https://www.deep-ml.com/intuition/every-user-every-movie) | easy | 2027-01-01 | [solution](intuition/every-user-every-movie-every-user-every-movie) |
 | [Fair share](https://www.deep-ml.com/intuition/fair-share) | easy | 2026-12-25 | [solution](intuition/fair-share-fair-share) |
 | [Grade calculator](https://www.deep-ml.com/intuition/grade-calculator) | easy | 2026-12-25 | [solution](intuition/grade-calculator-grade-calculator) |
 | [How spread out?](https://www.deep-ml.com/intuition/how-spread-out) | easy | 2026-12-27 | [solution](intuition/how-spread-out-how-spread-out) |
